@@ -37,6 +37,7 @@ return function(p)
     WhichKeyBorder                 = { fg = '#a16600' },
 
     AerialLine                     = { bg = '#1b6060' },
+    AerialLineNC                   = { bg = '#003f3f' },
     AerialGuide                    = { link = 'Comment' },
     AerialModule                   = { link = 'Constant' },
     AerialClass                    = { link = 'Type' },
