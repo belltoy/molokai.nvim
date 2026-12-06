@@ -286,7 +286,7 @@ return function(p, options)
   }
 
   local lsp = {
-    LspReferenceWrite                                = { bg = '#4b6924' },
+    LspReferenceWrite                                = { bg = '#3f5424' },
     LspReferenceRead                                 = { bg = '#213b8e' },
     LspReferenceText                                 = { bg = '#0f2375' },
     LspReferenceTarget                               = { link = 'LspReferenceText' },
